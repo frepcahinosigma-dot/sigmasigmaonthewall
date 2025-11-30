@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Names Page</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            padding: 40px;
+            text-align: center;
+        }
+        .name {
+            font-size: 2rem;
+            margin: 15px 0;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="name">طيز احمد</div> 
+    <div class="name">طيز كلر</div> 
+    <div class="name">طيز حمد</div> 
+    <div class="name">طيز خلفان</div> 
+
+</body>
+</html>
